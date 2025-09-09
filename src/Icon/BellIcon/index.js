@@ -1,0 +1,17 @@
+export const BellIcon = () => {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+        >
+            <path
+                fillRule="evenodd"
+                d="M14 2h-4v1.29C7.109 4.15 5 6.829 5 10v6H3v2h18v-2h-2v-6a7 7 0 0 0-5-6.71zm3 8v6H7v-6a5 5 0 0 1 10 0m-5 12a3 3 0 0 1-2.83-2h5.66A3 3 0 0 1 12 22"
+                clipRule="evenodd"
+            ></path>
+        </svg>
+    );
+};

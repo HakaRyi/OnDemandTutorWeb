@@ -1,0 +1,113 @@
+.wrapper {
+    padding: 16px 24px;
+    width: 100%;
+    background-color: #ffffff; // Nền trắng
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); // Đổ bóng dưới
+    position: sticky;
+    top: 0;
+    z-index: 999; // Hiển thị trên cùng
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.leftSide {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.logo {
+    cursor: pointer;
+}
+
+.navigator {
+    font-size: 1.8rem;
+}
+
+.rightSide {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.languageBtn {
+    margin-right: 24px;
+}
+
+.languageItems {
+    display: flex;
+    flex-direction: column;
+
+    .languageItem {
+        padding: 4px 12px;
+        margin-left: 0 !important;
+    }
+}
+
+.languageItem {
+    &:hover {
+        background-color: rgba(205, 203, 203, 0.38);
+    }
+}
+
+// Actions
+.icon {
+    width: 28px;
+    height: 28px;
+    font-weight: 500;
+    cursor: pointer;
+
+    &:hover {
+        color: #d13d76;
+    }
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    object-fit: cover;
+
+    &:hover {
+        cursor: pointer;
+    }
+}
+
+.popper {
+    border: solid black 1px;
+}
+
+.MenuItems {
+    display: flex;
+    flex-direction: column;
+
+    .logOut {
+        margin-left: 0 !important;
+    }
+}
+
+.navBtn {
+    padding-left: 0;
+
+    &:hover {
+        color: #f6347e;
+        cursor: pointer;
+    }
+}
+
+.hasNew {
+    color: #d13d76;
+}
+
+.notificationList {
+}
+
+.notificationItems {
+}

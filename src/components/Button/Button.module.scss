@@ -1,0 +1,65 @@
+.wrapper {
+    min-width: 88px;
+    padding: 10px 5px;
+    background-color: transparent;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    font-size: 16px;
+    font-family: 'Figtree', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+
+    + .wrapper {
+        margin-left: 8px;
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        background-color: #9b9b9b;
+        color: #fffdfd;
+    }
+}
+
+.icon {
+    display: inline-block;
+    width: 24px;
+    text-align: center;
+}
+
+.primary {
+    background-color: var(--primary);
+    color: var(--white);
+
+    &:hover {
+        background-color: rgb(246, 83, 83);
+    }
+}
+
+.outline {
+    background-color: var(--white);
+    color: var(--primary);
+    border-color: var(--primary);
+
+    &:hover {
+        background-color: rgb(246, 214, 214);
+    }
+}
+
+.text {
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.small {
+    min-width: 78px;
+    font-size: 12px;
+    padding: 6px 0px;
+}
+
+.large {
+    min-width: 150px;
+    font-size: 18px;
+    padding: 6px 0px;
+}

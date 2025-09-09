@@ -1,0 +1,223 @@
+.content-container {
+    overflow-y: auto;
+}
+
+/* Container */
+.container-fluid {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 4rem;
+    background: linear-gradient(180deg, #ffe4ec 0%, var(--white) 100%);
+}
+
+.wrap {
+    overflow-y: auto;
+    min-height: 100vh;
+    padding-top: 4rem;
+}
+
+/* Register box */
+.register-box {
+    width: 100%;
+    max-width: 50rem;
+    padding: 3.2rem 3.6rem;
+    background-color: var(--white);
+    border-radius: 1.6rem;
+    box-shadow: 0 1rem 3rem rgba(255, 105, 180, 0.1);
+}
+
+/* Headings */
+.register-box h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 1.2rem;
+}
+
+.register-box p {
+    font-size: 1.6rem;
+    color: #666;
+    margin-bottom: 2.4rem;
+}
+
+.register-box a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.register-box a:hover {
+    text-decoration: underline;
+}
+
+/* Input fields */
+input.form-control,
+select.form-select {
+    border: 1px solid #ffd6e9;
+    border-radius: 1.2rem;
+    font-size: 1.6rem;
+    padding: 1.2rem 1.6rem;
+    background-color: var(--white);
+    transition: all 0.2s ease-in-out;
+}
+
+input.form-control:focus,
+select.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255, 122, 172, 0.2);
+    outline: none;
+}
+
+input::placeholder {
+    color: #bbb;
+}
+
+/* Labels */
+.form-label {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+    color: var(--default-text-color);
+}
+
+/* Password toggle icon */
+.input-group-text {
+    border-radius: 0 1.2rem 1.2rem 0;
+    background-color: var(--white);
+    border: 1px solid #ffd6e9;
+    border-left: none;
+    color: var(--primary);
+    padding: 0 1rem;
+}
+
+.input-group .form-control {
+    border-right: none;
+}
+
+/* Button */
+.btn-pink {
+    background-color: var(--primary);
+    border: none;
+    color: var(--white);
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 1.2rem;
+    padding: 1.2rem 2rem;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0.5rem 1.5rem rgba(255, 122, 172, 0.3);
+}
+
+.btn-pink:hover {
+    background-color: #e60073;
+    box-shadow: 0 0.7rem 2rem rgba(255, 122, 172, 0.4);
+}
+
+/* Modal backdrop */
+.modal-backdrop-custom {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1050;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Modal box */
+.modal-content-custom {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 1.6rem;
+    width: 90%;
+    max-width: 40rem;
+    text-align: center;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.15);
+    animation: scaleIn 0.3s ease;
+    position: relative;
+    border-top: 0.6rem solid transparent;
+}
+
+.modal-content-custom.success {
+    border-color: #28a745;
+}
+
+.modal-content-custom.error {
+    border-color: #dc3545;
+}
+
+.modal-title-custom {
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.modal-message {
+    font-size: 1.6rem;
+    color: var(--default-text-color);
+    margin-bottom: 1.6rem;
+}
+
+/* Modal button */
+.modal-btn {
+    background-color: #ff72b6;
+    color: var(--white);
+    border: none;
+    border-radius: 0.8rem;
+    padding: 1rem 2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out, transform 0.2s;
+}
+
+.modal-btn:hover {
+    background-color: #e95aa2;
+    transform: translateY(-0.2rem);
+}
+
+.btn-pink {
+    background-color: var(--primary); /* dùng biến toàn cục */
+    color: var(--white);
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 12px 20px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 14px rgba(255, 122, 172, 0.3);
+    font-family: 'Figtree', sans-serif;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-pink:hover {
+    background-color: #e65f97; /* màu hover tối hơn 1 chút */
+    box-shadow: 0 6px 18px rgba(255, 122, 172, 0.4);
+    transform: translateY(-1px);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

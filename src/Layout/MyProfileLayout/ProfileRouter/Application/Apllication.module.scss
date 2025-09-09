@@ -1,0 +1,79 @@
+.comingSoon {
+    width: 50%;
+    height: 70%;
+    object-fit: cover;
+    position: absolute;
+    right: 5%;
+}
+
+.header {
+    font-weight: 700;
+    margin: 12px;
+}
+
+.create-form {
+    background: #fff;
+    width: 708px;
+    border: 1.5px solid var(--primary);
+    border-radius: 12px;
+    padding: 24px 20px;
+    box-shadow: 0 2px 16px rgba(231, 84, 128, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+    transition: box-shadow 0.2s;
+}
+
+.input {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 1.4rem;
+    transition: border 0.2s, box-shadow 0.2s;
+    outline: none;
+    background: #fafbfc;
+    color: #222;
+    &:focus {
+        border: 1.5px solid var(--primary);
+        box-shadow: 0 0 0 2px rgba(231, 84, 128, 0.15);
+        background: #fff;
+    }
+}
+
+textarea.input {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.btn {
+    background-color: rgb(255, 216, 222);
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+
+    &:hover {
+        background-color: rgb(247, 180, 192);
+    }
+}
+
+.certificate {
+    width: 708px;
+    border-radius: 8px;
+    border: 2px solid black;
+    padding: 8px 12px;
+    margin: 12px 0;
+    position: relative;
+}
+
+.certificateHeader {
+    font-size: 24px;
+    font-weight: 600;
+    display: block;
+}
+
+.status {
+    position: absolute;
+    top: 2%;
+    right: 2%;
+    color: rgb(18, 129, 18);
+}

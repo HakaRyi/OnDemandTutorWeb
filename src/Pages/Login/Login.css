@@ -1,0 +1,238 @@
+@import 'normalize.css';
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    --default-layout-header-height: 60px;
+    --default-layout-header-width: 1150px;
+
+    /* Colors */
+    --black: black;
+    --default-text-color: #333;
+    --primary: #ff7aac;
+    --white: #fff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+    font-family: 'Figtree', sans-serif;
+    font-size: 1.6rem;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+button,
+input,
+[tabindex] {
+    border: none;
+    outline: none;
+}
+
+button {
+    font-family: 'Figtree', sans-serif;
+    cursor: pointer;
+}
+
+a {
+    color: var(--default-text-color);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+/* ===== LOGIN ===== */
+.login-container {
+    min-height: 100vh;
+    background-color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 2rem;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 500px;
+    background-color: #fdfdfd;
+    border-radius: 1.2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 3rem 4rem;
+}
+
+.login-box h2 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--default-text-color);
+}
+
+.login-box .form-label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--default-text-color);
+}
+
+.login-box .form-control {
+    height: 4.4rem;
+    padding: 0 1.2rem;
+    font-size: 1.6rem;
+    border-radius: 0.6rem;
+    border: 1px solid #ccc;
+    margin-bottom: 1.5rem;
+}
+
+.login-box .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.25rem rgba(255, 122, 172, 0.25);
+}
+
+.login-box .btn-login {
+    background-color: var(--primary);
+    color: white;
+    font-weight: 600;
+    font-size: 1.6rem;
+    padding: 1.2rem;
+    width: 100%;
+    border-radius: 0.6rem;
+    transition: background-color 0.3s ease;
+}
+
+.login-box .btn-login:hover {
+    background-color: #ff5b9d;
+}
+
+/* Links */
+.login-box .student,
+.login-box .tutor {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.login-box .student:hover,
+.login-box .tutor:hover {
+    text-decoration: underline;
+}
+
+/* Forgot password and remember */
+.login-box .d-flex {
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+}
+
+.login-box .text-muted {
+    font-size: 1.4rem;
+    text-align: center;
+    margin-top: 2rem;
+    color: #666;
+}
+
+.login-box .text-muted a {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+/* ===== PASSWORD TOGGLE ICON ===== */
+.password-input {
+    padding-right: 4rem; /* space for icon */
+}
+
+.toggle-password-icon {
+    position: absolute;
+    top: 50%;
+    right: 1.2rem;
+    transform: translateY(-50%);
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #888;
+    z-index: 10;
+}
+
+/* ===== CUSTOM MODAL ===== */
+.custom-modal .modal-content {
+    border-radius: 1.2rem;
+    border: none;
+    padding: 2rem;
+    text-align: center;
+    font-family: 'Figtree', sans-serif;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.custom-modal .modal-header {
+    border-bottom: none;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.custom-modal .modal-header .modal-title {
+    width: 100%;
+}
+
+.custom-modal .modal-body {
+    font-size: 1.6rem;
+    color: var(--default-text-color);
+}
+
+.custom-modal .modal-footer {
+    border-top: none;
+}
+
+/* Icon styles */
+.success-icon i {
+    font-size: 4rem;
+    color: var(--primary);
+    margin-bottom: 0.8rem;
+}
+
+.error-icon i {
+    font-size: 4rem;
+    color: #dc3545;
+    margin-bottom: 0.8rem;
+}
+
+/* Modal button */
+.custom-modal .btn-pink {
+    background-color: var(--primary);
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 0.8rem;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.custom-modal .btn-pink:hover {
+    background-color: #ff5b9d;
+    transform: translateY(-2px);
+}
+
+/* ===== REMOVE FOOTER FROM LOGIN PAGE ===== */
+.footer-dark {
+    display: none !important;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 576px) {
+    .login-box {
+        padding: 2rem;
+    }
+
+    .login-box h2 {
+        font-size: 2.4rem;
+    }
+}

@@ -1,0 +1,29 @@
+.page {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+
+    .sidebar {
+        flex: 0 0 30%;
+    }
+    .content {
+        flex: 1;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1rem;
+
+        .count {
+            font-size: 1.4rem;
+        }
+    }
+
+    .list {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr));
+        gap: 1.5rem;
+    }
+}

@@ -1,0 +1,23 @@
+.wrapper {
+    width: 900px;
+    button {
+        margin-top: 12px;
+        width: 200px;
+    }
+}
+
+.header {
+    margin: 24px 0;
+}
+
+.notice {
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.delBtn {
+    background-color: rgb(255, 114, 114);
+    color: rgb(37, 37, 37);
+    font-weight: 700;
+}

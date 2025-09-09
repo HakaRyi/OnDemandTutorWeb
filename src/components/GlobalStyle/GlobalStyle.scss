@@ -1,0 +1,50 @@
+@import 'normalize.css';
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+// File nay dung de css chung cho toan bo du an
+:root {
+    --default-layout-header-height: 60px;
+    --default-layout-header-width: 1150px;
+
+    //Colors
+    --black: black;
+    --default-text-color: #333;
+    --primary: #ff7aac;
+    --white: #fff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%; // 1 rem = 10px
+}
+body {
+    font-family: 'Figtree', sans-serif;
+    font-size: 1.6rem;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; // ✅ tránh tràn ngang
+}
+button,
+input,
+[tabindex] {
+    border: none;
+    outline: none;
+}
+
+button {
+    font-family: 'Figtree', sans-serif;
+}
+
+a[href] {
+    color: var(--default-text-color);
+    text-decoration: none;
+}
+
+.no-scroll {
+    overflow-y: hidden;
+}

@@ -1,0 +1,401 @@
+.homepage {
+    .hero {
+        background-color: var(--primary);
+        color: var(--white);
+        padding: 6rem 2rem;
+
+        .heroContainer {
+            max-width: var(--default-layout-header-width);
+            margin: 0 auto;
+        }
+
+        .heroGrid {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 4rem;
+
+            @media (max-width: 768px) {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        .heroContent {
+            flex: 1;
+
+            .badge {
+                display: inline-block;
+                background-color: rgba(0, 0, 0, 0.2);
+                padding: 0.6rem 1.2rem;
+                border-radius: 2rem;
+                font-size: 1.3rem;
+                font-weight: 500;
+                margin-bottom: 1rem;
+            }
+
+            h1 {
+                font-size: 3.6rem;
+                margin-bottom: 1.5rem;
+
+                .highlight {
+                    color: #ffdae1;
+                }
+            }
+
+            p {
+                font-size: 1.6rem;
+                margin-bottom: 2rem;
+            }
+
+            .buttonGroup {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 1.5rem;
+                margin-bottom: 2rem;
+
+                .primaryBtn,
+                .outlineBtn {
+                    padding: 1rem 2.4rem;
+                    font-size: 1.6rem;
+                    font-weight: 600;
+                    border-radius: 0.6rem;
+                    cursor: pointer;
+                    transition: 0.3s ease;
+                }
+
+                .primaryBtn {
+                    background-color: var(--white);
+                    color: var(--primary);
+
+                    &:hover {
+                        background-color: black;
+                        color: var(--white);
+                    }
+                }
+
+                .outlineBtn {
+                    background-color: transparent;
+                    border: 2px solid var(--white);
+                    color: var(--white);
+
+                    &:hover {
+                        background-color: var(--primary);
+                        color: var(--black);
+                        border: 2px solid var(--black);
+                    }
+                }
+            }
+
+            .stats {
+                display: flex;
+                gap: 2rem;
+                font-size: 1.4rem;
+                flex-wrap: wrap;
+
+                div {
+                    display: flex;
+                    align-items: center;
+                    gap: 0.5rem;
+                }
+
+                .star {
+                    font-size: 1.6rem;
+                }
+            }
+        }
+
+        .heroImage {
+            flex: 1;
+
+            img {
+                width: 100%;
+                border-radius: 1rem;
+                box-shadow: 0 0.4rem 1.2rem rgba(0, 0, 0, 0.1);
+            }
+        }
+    }
+
+    .container {
+        max-width: var(--default-layout-header-width);
+        margin: 0 auto;
+        padding: 0 2rem;
+    }
+
+    .featuredTutors {
+        background-color: #f9f9f9;
+        padding: 4rem 2rem;
+
+        h2 {
+            text-align: center;
+            font-size: 2.4rem;
+            margin-bottom: 2rem;
+        }
+
+        .tutorList {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr));
+            gap: 2rem;
+
+            @media (max-width: 768px) {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .tutorCard {
+            background-color: var(--white);
+            padding: 1.6rem;
+            border-radius: 0.8rem;
+            text-align: center;
+            box-shadow: 0 0 1rem rgba(0, 0, 0, 0.05);
+            cursor: pointer;
+
+            img {
+                width: 12rem;
+                height: 12rem;
+                border-radius: 50%;
+                object-fit: cover;
+                margin-bottom: 1rem;
+            }
+
+            h3 {
+                font-size: 1.6rem;
+                margin-bottom: 0.5rem;
+                color: var(--default-text-color);
+            }
+
+            p {
+                font-size: 1.4rem;
+                color: #555;
+            }
+        }
+        .loadMoreContainer {
+            margin-top: 2rem;
+            text-align: center;
+
+            .loadMoreBtn {
+                padding: 1rem 2.4rem;
+                font-size: 1.6rem;
+                font-weight: 600;
+                background-color: var(--primary);
+                color: var(--white);
+                border: none;
+                border-radius: 0.6rem;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+
+                &:hover {
+                    background-color: #000000; // hoặc dùng biến --primary-dark nếu có
+                }
+
+                text-decoration: none; // vì là Link nên bỏ gạch chân
+                display: inline-block; // để nó behave như button
+            }
+        }
+    }
+
+    .benefits {
+        background-color: var(--white);
+        padding: 6rem 2rem;
+
+        h2 {
+            text-align: center;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--default-text-color);
+            margin-bottom: 4rem;
+        }
+
+        .benefitItems {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            justify-content: center;
+
+            .benefit {
+                background-color: #fafafa;
+                border-radius: 1.2rem;
+                box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.05);
+                padding: 2.4rem 1.6rem;
+                max-width: 28rem;
+                text-align: center;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+                &:hover {
+                    transform: translateY(-0.5rem);
+                    box-shadow: 0 0.6rem 1.4rem rgba(0, 0, 0, 0.1);
+                }
+
+                img {
+                    width: 6rem;
+                    height: 6rem;
+                    object-fit: cover;
+                    border-radius: 50%;
+                    margin-bottom: 1.6rem;
+                    box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.1);
+                }
+
+                p {
+                    font-size: 1.5rem;
+                    font-weight: 500;
+                    color: #333;
+                    line-height: 1.6;
+                }
+            }
+
+            @media (max-width: 768px) {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    }
+
+    .howItWorks {
+        background-color: #fefefe;
+        padding: 6rem 2rem;
+
+        h2 {
+            text-align: center;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--default-text-color);
+            margin-bottom: 4rem;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); // ✅ 4 bước 1 hàng
+            gap: 2.4rem;
+            justify-content: center;
+
+            .step {
+                background-color: #ffffff;
+                border: 1px solid #eaeaea;
+                border-radius: 1.2rem;
+                padding: 3rem 2rem;
+                text-align: center;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.05);
+
+                &:hover {
+                    transform: translateY(-0.5rem);
+                    box-shadow: 0 0.6rem 1.4rem rgba(0, 0, 0, 0.1);
+                }
+
+                h3 {
+                    font-size: 2rem;
+                    font-weight: 600;
+                    margin-bottom: 1rem;
+                    color: var(--primary);
+                }
+
+                p {
+                    font-size: 1.5rem;
+                    color: #555;
+                    line-height: 1.6;
+                }
+            }
+
+            @media (max-width: 1024px) {
+                grid-template-columns: repeat(2, 1fr); // tablet: chia 2 hàng
+            }
+
+            @media (max-width: 576px) {
+                grid-template-columns: 1fr; // mobile: 1 cột
+            }
+        }
+    }
+    .joinAsTutor {
+        background-color: #e0f7fa;
+        padding: 4rem 2rem;
+
+        .tutorBox {
+            max-width: 60rem;
+            margin: 0 auto;
+            text-align: center;
+
+            h2 {
+                font-size: 2.2rem;
+                margin-bottom: 1rem;
+                color: var(--default-text-color);
+            }
+
+            p {
+                font-size: 1.5rem;
+                margin-bottom: 1rem;
+                color: #333;
+            }
+
+            ul {
+                list-style: none;
+                padding: 0;
+                margin: 0 auto 1rem;
+
+                li {
+                    margin: 0.5rem 0;
+                    font-size: 1.4rem;
+                    color: #444;
+                }
+            }
+
+            button {
+                margin-top: 1rem;
+                padding: 1rem 2rem;
+                background-color: #00796b;
+                color: var(--white);
+                font-size: 1.6rem;
+                font-weight: bold;
+                border-radius: 0.6rem;
+                cursor: pointer;
+
+                &:hover {
+                    background-color: #00695c;
+                }
+            }
+        }
+    }
+
+    .testimonials {
+        background-color: #fdfdfd;
+        padding: 4rem 2rem;
+
+        h2 {
+            text-align: center;
+            font-size: 2.4rem;
+            margin-bottom: 2rem;
+        }
+
+        .testimonialList {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+
+            .testimonial {
+                max-width: 32rem;
+                background-color: var(--white);
+                padding: 1.6rem;
+                border-radius: 0.8rem;
+                box-shadow: 0 0.2rem 1rem rgba(0, 0, 0, 0.05);
+
+                p {
+                    font-style: italic;
+                    font-size: 1.4rem;
+                    color: #444;
+                }
+
+                strong {
+                    display: block;
+                    margin-top: 1rem;
+                    font-size: 1.3rem;
+                    color: #777;
+                }
+            }
+
+            @media (max-width: 768px) {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    }
+}

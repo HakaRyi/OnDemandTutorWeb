@@ -1,0 +1,335 @@
+.skeleton-box {
+    background-color: #e2e2e2;
+    border-radius: 4px;
+    animation: pulse 1.4s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0% {
+        background-color: #e2e2e2;
+    }
+    50% {
+        background-color: #f0f0f0;
+    }
+    100% {
+        background-color: #e2e2e2;
+    }
+}
+
+.skeleton-title {
+    height: 20px;
+    width: 60%;
+    margin-bottom: 8px;
+}
+
+.skeleton-subtitle {
+    height: 16px;
+    width: 40%;
+    margin-bottom: 6px;
+}
+
+.skeleton-content {
+    height: 60px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.skeleton-button {
+    height: 32px;
+    width: 100px;
+    margin-top: 10px;
+}
+
+.wrapper,
+.btn_wrapper {
+    width: 708px;
+}
+
+.btn_wrapper {
+    display: flex;
+    justify-content: space-around;
+}
+
+// Form
+.show_form-btn {
+    width: 608px;
+    border-radius: 8px;
+    border: solid 2px rgba(173, 173, 173, 0.429);
+    background-image: linear-gradient(to right, white, pink, white);
+    margin-bottom: 12px;
+
+    &:hover {
+        border-color: rgb(66, 65, 65);
+    }
+}
+.create-form {
+    background: #fff;
+    width: 708px;
+    border: 1.5px solid var(--primary);
+    border-radius: 12px;
+    padding: 24px 20px;
+    box-shadow: 0 2px 16px rgba(231, 84, 128, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+    transition: box-shadow 0.2s;
+}
+
+.input {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 1.4rem;
+    transition: border 0.2s, box-shadow 0.2s;
+    outline: none;
+    background: #fafbfc;
+    color: #222;
+    &:focus {
+        border: 1.5px solid var(--primary);
+        box-shadow: 0 0 0 2px rgba(231, 84, 128, 0.15);
+        background: #fff;
+    }
+}
+
+textarea.input {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.post-container {
+    display: flex;
+    border: 2px solid rgb(155, 145, 145);
+    border-radius: 8px;
+    margin: 8px 12px;
+    overflow: hidden;
+    position: relative;
+
+    &:hover {
+        border-color: black;
+    }
+}
+
+.content {
+    padding: 8px;
+    border-right: solid 1px rgba(128, 128, 128, 0.156);
+    flex: 1;
+    position: relative;
+}
+
+.post-subject {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-weight: 600;
+}
+.post-date,
+.post-address {
+    margin-top: 4px;
+}
+
+.btn {
+    background-color: rgb(255, 216, 222);
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+
+    &:hover {
+        background-color: rgb(247, 180, 192);
+    }
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(150, 149, 149, 0.319);
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+}
+
+.container {
+    left: 50%;
+    top: 50%;
+    position: absolute;
+    height: 100%;
+    width: 1276px;
+    transform: translate(-50%, -40%);
+}
+
+.modal-content {
+    background-color: white;
+    width: 50%;
+    height: 80%;
+    position: absolute;
+    top: 2%;
+    left: 50%;
+    transform: translate(-50%);
+    border: 2px solid black;
+    border-radius: 8px;
+    overflow-y: auto;
+    padding: 32px 8px;
+}
+
+.notFoundImg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    height: 100%;
+}
+
+.request {
+    border: 2px solid rgb(250, 172, 252);
+    border-radius: 12px;
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: #f4d4ffd1;
+}
+
+.avartar {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+.des {
+    margin-left: 8px;
+    flex: 1;
+}
+
+.handleBtn {
+    position: relative;
+    width: 180px;
+    margin-right: 8px;
+    margin-bottom: 40px;
+
+    button {
+        transition: opacity 0.4s ease, transform 0.3s ease;
+        opacity: 1;
+        transform: scale(1);
+        pointer-events: auto;
+        position: absolute;
+
+        &.hidden {
+            opacity: 0;
+            transform: scale(0.9);
+            pointer-events: none;
+        }
+
+        &.visible {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    button + button {
+        margin-left: 92px !important;
+    }
+}
+
+.accept {
+    background-color: rgb(92, 255, 92);
+
+    &:hover {
+        background-color: rgb(55, 216, 55);
+        cursor: pointer;
+    }
+}
+
+.reject {
+    background-color: rgb(252, 121, 104);
+    &:hover {
+        cursor: pointer;
+        background-color: rgb(225, 86, 68);
+    }
+}
+
+.deleteBtn {
+    position: absolute;
+    top: 2%;
+    left: 2%;
+    padding: 3px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: rgb(252, 121, 104);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    z-index: 1;
+}
+
+.deleteBtn:hover {
+    background-color: rgb(225, 86, 68);
+    transform: scale(1.05);
+}
+
+.contactBtn {
+    background-color: rgb(92, 255, 92);
+    border: 2px solid rgb(150, 150, 150);
+
+    &:hover {
+        background-color: rgb(55, 216, 55);
+        cursor: pointer;
+    }
+}
+
+.removeBtn {
+    background-color: rgb(252, 121, 104);
+    &:hover {
+        cursor: pointer;
+        background-color: rgb(225, 86, 68);
+    }
+}
+
+.closeBtn {
+    background: transparent;
+    font-size: 24px;
+    position: absolute;
+    top: 3%;
+    right: 26%;
+    z-index: 1;
+
+    &:hover {
+        cursor: pointer;
+    }
+}
+.statusLabel {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    border-radius: 6px;
+    margin-top: 8px;
+    margin-left: 16px;
+    text-align: center;
+}
+
+.statusLabel.accepted {
+    background-color: #d3f9d8;
+    color: #2f9e44;
+    border: 1px solid #b2f2bb;
+}
+
+.statusLabel.rejected {
+    background-color: #ffc9c9;
+    color: #c92a2a;
+    border: 1px solid #ffa8a8;
+}
+
+.EditBtn {
+    position: absolute;
+    bottom: 5px;
+    right: 70px;
+    padding: 0;
+
+    &:hover {
+        color: rgb(250, 71, 71);
+    }
+}
