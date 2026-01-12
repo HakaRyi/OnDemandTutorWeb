@@ -1,0 +1,6 @@
+@demoAPITutor_HostAddress = http://localhost:7069
+
+GET {{demoAPITutor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
